@@ -16,7 +16,7 @@ t,8973,-4394,579,-500,579,-500,579,-1605,579,-500,579,-500,579,-500,579,-500,579
 The durations shown in channel clock periods are equal to the duration in microseconds because I chose a channel clock of 1MHz.
 
 # About CORS
-A full description of CORS is beyond the scope of this WIKI.  This short description explains the CORS implementation in this application.  Se online resources for more information.
+A full description of CORS is beyond the scope of this WIKI.  This short description explains the CORS implementation in this application.  See online resources for more information.
 
 The Same-Origin-Policy is an industry-standard browser function that protects information from one web site from being accessed by software from a different web site.  The restrictions are fairly stringent.  Exceptions to this policy are allowed using Cross-Origin-Resource-Sharing (CORS).
 
