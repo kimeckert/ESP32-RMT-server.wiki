@@ -2,11 +2,7 @@ Welcome to the ESP32-RMT-server wiki!
 # Status
 The code compiles and runs on an Adafruit ESP32 Feather board.  I have an IR LED and driver circuit implemented and connected to the board.  I have a web page with JavaScript that sends commands to the ESP32.  The visible LED (for debug feedback) on the board blinks like it should after the POST request is decoded.  I have succeeded in muting my Vizio TV.
 
-I have lots of testing to do on other IR-controlled units in my house.  The demo HTML file is uploaded to the GitHub site and was used for my testing.
-
-The code is effectively beta.  Have fun with it.  I will update both the application and the web page as I find issues and enhancements.
-
-I will eventually integrate this ESP32 in my home control application.  That will be a different repository.
+I have more testing to do on other IR-controlled units in my house, but this application seems to be stable.  It has all of the functionality that I plan to implement.  I am calling it released.
 
 # Example
 I tested the following code to successfully mute my Vizio TV.  It is NEC format with device code 0x04 and function code 0x09, when decoded as least-significant-bit transmitted first.
