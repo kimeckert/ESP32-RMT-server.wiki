@@ -11,7 +11,7 @@ t,8973,-4394,579,-500,579,-500,579,-1605,579,-500,579,-500,579,-500,579,-500,579
 
 The durations shown in channel clock periods are equal to the duration in microseconds because I chose a channel clock of 1MHz.  If you choose a different channel clock frequency, you will need to scale your durations accordingly.
 
-For example:
+## For example:
 * You choose a RMT_CLK_DIV value of 100. Your resulting channel clock will be:
   * Frequency = 80MHz / 100 = 800KHz
   * Period = 1.25 microseconds
