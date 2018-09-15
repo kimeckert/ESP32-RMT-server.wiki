@@ -15,7 +15,7 @@ For example:
 * You choose a RMT_CLK_DIV value of 100. Your resulting channel clock will be:
   * Frequency = 80MHz / 100 = 800KHz
   * Period = 1.25 microseconds
-* Multiply your desired durations in microseconds by 0.8 to get the duration in channel clock cycles.
+* Multiply your desired durations in microseconds by 0.8 to get the duration in channel clock cycles.  Round to the nearest integer, because the RMT accepts only integer values.
 
 # About CORS
 A full description of CORS is beyond the scope of this WIKI.  This short description explains the CORS implementation in this application.  See online resources for more information.
