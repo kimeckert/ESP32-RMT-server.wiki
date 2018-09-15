@@ -11,6 +11,12 @@ t,8973,-4394,579,-500,579,-500,579,-1605,579,-500,579,-500,579,-500,579,-500,579
 
 The durations shown in channel clock periods are equal to the duration in microseconds because I chose a channel clock of 1MHz.  If you choose a different channel clock frequency, you will need to scale your durations accordingly.
 
+For example:
+* You choose a RMT_CLK_DIV value of 100. Your resulting channel clock will be:
+  * Frequency = 80MHz / 100 = 800KHz
+  * Period = 1.25 microseconds
+* Multiply your desired durations in microseconds by 0.8 to get the duration in channel clock cycles.
+
 # About CORS
 A full description of CORS is beyond the scope of this WIKI.  This short description explains the CORS implementation in this application.  See online resources for more information.
 
