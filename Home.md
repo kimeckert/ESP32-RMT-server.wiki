@@ -9,7 +9,7 @@ I tested the following code to successfully mute my Vizio TV.  It is NEC format 
 
 t,8973,-4394,579,-500,579,-500,579,-1605,579,-500,579,-500,579,-500,579,-500,579,-500,579,-1605,579,-1605,579,-500,579,-1605,579,-1605,579,-1605,579,-1605,579,-1605,579,-1605,579,-500,579,-500,579,-1605,579,-500,579,-500,579,-500,579,-500,579,-500,579,-1605,579,-1605,579,-500,579,-1605,579,-1605,579,-1605,579,-1605,579,0
 
-The durations shown in channel clock periods are equal to the duration in microseconds because I chose a channel clock of 1MHz.
+The durations shown in channel clock periods are equal to the duration in microseconds because I chose a channel clock of 1MHz.  If you choose a different channel clock frequency, you will need to scale your durations accordingly.
 
 # About CORS
 A full description of CORS is beyond the scope of this WIKI.  This short description explains the CORS implementation in this application.  See online resources for more information.
