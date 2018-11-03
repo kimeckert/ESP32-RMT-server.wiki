@@ -26,11 +26,11 @@ The software in this application was designed to be delivered from a traditional
 
 There are complex protocols to enable this CORS communication, but this application uses the simple method.  It sends a **POST** request with Content-Type **text/plain**.  This simple request does not require CORS authorization.  It does restrict **ANY** response from the ESP32, including the simple HTTP response, such as **OK** from being received by the client browser software.  As a result, the browser sending the POST request to the ESP32 cannot know whether the ESP32 correctly decoded the POST data.  This application sends a response, and the response can be received by the browser, but the browser does not deliver that response to the JavaScript that sent the POST request.
 
-| | Raspberry Pi Web Server | Web browser on computer or phone | ESP32 Feather |
+|  | Raspberry Pi Web Server | Web browser on computer or phone | ESP32 Feather |
 |  | --- | --- | --- |
-| 1 | | The browser requests a web page from the web server. | |
-| 2 | The server delivers HTML and JavaScript to the browser. | | |
-| 3 | | The user selects a command from the web page to send to the ESP32. | |
-| 4 | | The browser sends the POST command to the ESP32 | |
-| 5 | | | The ESP32 receives the POST command, decodes it and sends the information to the RMT peripheral. |
-| 6 | | | The ESP32 RMT peripheral transmits the coded information from the output pin to the IR LED. |
+| 1 |  | The browser requests a web page from the web server. |  |
+| 2 | The server delivers HTML and JavaScript to the browser. |  |  |
+| 3 |  | The user selects a command from the web page to send to the ESP32. |  |
+| 4 |  | The browser sends the POST command to the ESP32 |  |
+| 5 |  |  | The ESP32 receives the POST command, decodes it and sends the information to the RMT peripheral. |
+| 6 |  |  | The ESP32 RMT peripheral transmits the coded information from the output pin to the IR LED. |
