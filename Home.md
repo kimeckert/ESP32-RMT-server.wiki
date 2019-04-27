@@ -4,6 +4,8 @@ The code compiles and runs on an Adafruit ESP32 Feather board.  I have an IR LED
 
 This application seems to be stable.  It has all of the functionality that I plan to implement.  I am calling it released.
 
+Note: An issue has been raised about long POST transmissions being fragmented and not reassembled. The person raising the issue has a software solution. An alternative is to enable the CONFIG_LWIP_IP_REASSEMBLY configuration option. I cannot test either of them, so cannot compare them.
+
 # Example
 I tested the following code to successfully mute my Vizio TV.  It is NEC format with device code 0x04 and function code 0x09, when decoded as least-significant-bit transmitted first.
 
